@@ -1,6 +1,6 @@
 # Vibe v1.0 (GLM 5.4 SillyTavern Preset)
 
-**캐논(Canon) → 위브(Weave)**를 잇는 세 번째 실리태번 Chat Completion 프리셋입니다.
+**캐논(Canon) → 위브(Weave)**를 잇는 세 번째 실리태번 경량 프리셋입니다. 주로 GLM 티키타카 억제용으로 설계되었으며 나노짚 모델과도 호환됩니다.
 
 - **배포 페이지**: https://chatsi-svg.github.io/vibe-preset/
 - **파일**: `Vibe1.0_261230.json` (프리셋 + `바이브 인포블럭` 정규식 내장)
