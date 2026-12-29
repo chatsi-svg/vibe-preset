@@ -376,7 +376,7 @@
       <h1>Vibe v1.0</h1>
       <p>
         <strong>캐논(Canon) → 위브(Weave)</strong>를 잇는 세 번째 경량 프리셋.<br />
-        주로 GLM 티키타카·시트콤 드립 억제에 초점을 맞췄으며, <strong>나노짚 모델</strong>에서도 가볍게 호환됩니다.
+        GLM의 티키타카·시트콤 드립 억제에 초점을 맞췄으며, <strong>나노짚 모델</strong>에서도 가볍게 호환됩니다.
       </p>
       <div class="actions">
         <a class="btn btn-primary" href="./Vibe1.0_261230.json" download="Vibe1.0_261230.json">
@@ -404,8 +404,8 @@
         <div class="card">
           <h3>🎭 모듈형 장르 토글</h3>
           <p>
-            <code>자연스럽게</code> · <code>혐관</code> · <code>앵슷</code> · <code>롬콤</code> 토글을 켜고 끌 수 있으며,
-            <code>최종장르</code> 블록에 <code>if</code> 매크로로 자동 합쳐집니다.
+            <code>자연스럽게</code> · <code>혐관</code> · <code>앵슷</code> · <code>롬콤</code> 토글을 상황에 맞게
+            선택할 수 있습니다. 기존 장르를 사용하고 싶지 않을 때는 <strong>자연스럽게</strong>를 선택하시면 인풋 흐름대로 진행됩니다.
           </p>
         </div>
         <div class="card">
@@ -416,10 +416,10 @@
           </p>
         </div>
         <div class="card">
-          <h3>📊 반응형 인포블럭 정규식 내장</h3>
+          <h3>🧩 누덕 필요 안내 (출력언어·NSFW·탈옥)</h3>
           <p>
-            PC·모바일 반응형 글래스 카드 UI를 출력하는 <code>바이브 인포블럭</code> 정규식이 프리셋 내부에
-            포함되어 있어 별도 설치 없이 바로 표시됩니다.
+            출력언어, NSFW, 탈옥 프롬프트는 프리셋에 따로 포함되어 있지 않습니다.
+            필요한 경우 별도 누덕(로어북·외부 프롬프트)을 연결해 함께 사용해 주세요.
           </p>
         </div>
       </div>
@@ -470,46 +470,6 @@
             <div class="sinfo-box"><b>♙ {{user}}</b><span>oversized grey hoodie, straight-leg jeans, white sneakers</span></div>
             <div class="sinfo-box"><b>♟ {{char}}</b><span>grey athletic tee, navy warmup pants, white sneakers</span></div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="section-title">🎛️ 토글 구성 & 사용 가이드</h2>
-      <div class="tree-box">───〔 🎭 장르 선택 〕───
-   ├─ 🌿 장르없이 자연스럽게
-   ├─ ⚡ 혐관
-   ├─ 🌧️ 앵슷
-   ├─ 🌸 롬콤
-   ╰─▶ 🎯 최종장르
-
-───〔 ⏱️ 서사 속도 〕───
-   ├─ 🐢 느림
-   ╰─ 🚶 기본
-
-🚫 사칭금지  /  🔓 사칭허용  (둘 중 하나만 ON)</div>
-
-      <div class="guide-list" style="margin-top: 14px;">
-        <div class="guide-item">
-          <strong>1. 추천 모델 & API 세팅</strong>
-          <span>
-            타깃 모델: <strong>GLM 5.4</strong> (나노짚 모델 호환 가능) · 추천 온도: <code>0.55 ~ 0.75</code> ·
-            <code>Reasoning Effort</code>는 <code>low</code> 또는 <code>medium</code> 권장 (<code>min</code>에서는 금지 규칙을 흘릴 수 있습니다).
-          </span>
-        </div>
-        <div class="guide-item">
-          <strong>2. 임포트 방법</strong>
-          <span>
-            SillyTavern → <strong>AI 응답 설정(Chat Completion)</strong> → 프리셋 가져오기에서 <code>Vibe1.0_261230.json</code> 선택.
-            내장된 <code>바이브 인포블럭</code> 정규식 사용 시 프롬프트의 <code>📊 인포블럭</code> 토글을 켜두세요.
-          </span>
-        </div>
-        <div class="guide-item">
-          <strong>3. 장르 토글 & 매크로 안내</strong>
-          <span>
-            <code>장르 선택</code> 하위 토글들은 단독 또는 중복 선택이 가능합니다.
-            <code>{{if}}</code> 조건문 매크로(CBS 확장)를 지원하는 환경에서 동작하며, 미지원 환경에서는 <code>🎯 최종장르</code>를 끄고 사용하거나 직접 텍스트로 분리해 주세요.
-          </span>
         </div>
       </div>
     </section>
